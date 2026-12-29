@@ -19,12 +19,17 @@ msgid "Allowed Partner"
 msgstr ""
 
 #. module: ssi_task_data_requirement
+#: model:ir.model.fields,field_description:ssi_task_data_requirement.field_project_task__data_requirement_ids
+msgid "Data Requirement"
+msgstr ""
+
+#. module: ssi_task_data_requirement
 #: model:ir.model.fields,field_description:ssi_task_data_requirement.field_project_task__data_requirement_status
 msgid "Data Requirement Status"
 msgstr ""
 
 #. module: ssi_task_data_requirement
-#: model:ir.model.fields,field_description:ssi_task_data_requirement.field_project_task__data_requirement_ids
+#: model:ir.model.fields,field_description:ssi_task_data_requirement.field_project_task__data_requirement_document_ids
 msgid "Data Requirements"
 msgstr ""
 
