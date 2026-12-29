@@ -664,6 +664,15 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_project
+#: model:ir.model.fields,help:ssi_project.field_project_deliverable__note
+#: model:ir.model.fields,help:ssi_project.field_project_milestone__note
+#: model:ir.model.fields,help:ssi_project.field_project_phase__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_project
 #: model_terms:ir.ui.view,arch_db:ssi_project.project_deliverable_type_view_search
 msgid "Group By"
 msgstr ""
@@ -1103,6 +1112,18 @@ msgstr ""
 #. module: ssi_project
 #: model:ir.model.fields,field_description:ssi_project.field_project_phase__parent_id
 msgid "Parent Phase"
+msgstr ""
+
+#. module: ssi_project
+#: model:ir.model.fields,help:ssi_project.field_project_deliverable__company_partner_id
+#: model:ir.model.fields,help:ssi_project.field_project_milestone__company_partner_id
+#: model:ir.model.fields,help:ssi_project.field_project_phase__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_project
@@ -1740,6 +1761,18 @@ msgstr ""
 #. module: ssi_project
 #: model:ir.model.fields,field_description:ssi_project.field_create_sucessor_task_detail__wizard_id
 msgid "Wizard"
+msgstr ""
+
+#. module: ssi_project
+#: model:ir.model.fields,help:ssi_project.field_project_deliverable__state
+#: model:ir.model.fields,help:ssi_project.field_project_milestone__state
+#: model:ir.model.fields,help:ssi_project.field_project_phase__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_project
